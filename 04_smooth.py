@@ -1,6 +1,6 @@
 '''
 python-opencv tutorial
-Create trackbar control.
+Smoothing image by gaussian filter.
 Usage:
 	04_smooth.py imagename
 
